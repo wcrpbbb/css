@@ -1,0 +1,79 @@
+body {
+    background-color: rgb(253, 234, 240);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+header {
+    background-color: rgb(221, 78, 78);
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.container{
+    display: flex;
+}
+.link a{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.icon img {
+    height: 30px;
+
+}
+
+.profile {
+    background-color: rgb(236, 160, 175);
+    margin: 10px;
+    width: 300px;
+    padding: 10px;
+    color: rgb(221, 78, 78);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#about-me {
+    display: flex;
+}
+
+.pic img{
+    width:  500px;
+}
+h1{
+    color: rgb(255, 22, 22);
+    font-size: 50px;
+    font-weight: bold;   
+}
+.allskill{
+    display: flex;
+}
+
+.diwa img {
+    height: 200px;
+}
+.diwa {
+    border: 1px solid lightgrey;
+    margin-left: 10px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0px 10px 20px grey;
+}
+
+h2{
+    color: rgb(218, 0, 109);
+}
+.all_rec {
+    display: flex;
+}
+
+.recom{
+    border: 1px solid grey;
+    margin-left: 20px;
+    border-radius: 10px;
+    padding: 10px; 
+}
+span{
+    color: coral;
+    font-size: 30pxS;
+}
